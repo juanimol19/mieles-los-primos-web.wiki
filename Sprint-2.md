@@ -23,6 +23,8 @@ Fuera de alcance: Vue.js, backend, base de datos y Mercado Pago (Sprint 3).
 
 ## Issues y Pull Requests
 
+El estado de cada tarea se sigue en el [tablero Kanban](https://github.com/users/juanimol19/projects/7), con las columnas Por hacer, En curso, En revisión y Hecho, y el campo **Materia**.
+
 ### Desarrollo del sitio
 
 | Issue | Tarea | PR | Estado |

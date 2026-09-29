@@ -14,6 +14,7 @@ Es un trabajo práctico individual de 3.er año de la **Tecnicatura Superior en 
 | **Docente** | Prof. Erick Gastón Ibáñez |
 | **Materias** | Desarrollo de Sitios Web · Dirección y Gestión de Proyectos · El Emprendedor Digital y el Contexto · Legislación Informática |
 | **Repositorio** | [juanimol19/mieles-los-primos-web](https://github.com/juanimol19/mieles-los-primos-web) |
+| **Tablero Kanban** | [Mieles Los Primos — Kanban](https://github.com/users/juanimol19/projects/7) |
 | **Instagram** | [@losprimos.miel](https://www.instagram.com/losprimos.miel/) |
 
 ## Estado
