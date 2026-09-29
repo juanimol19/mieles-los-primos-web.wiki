@@ -1,1 +1,40 @@
-Welcome to the mieles-los-primos-web wiki!
+# Mieles Los Primos — Miel del Impenetrable
+
+E-commerce del emprendimiento apícola familiar **Mieles Los Primos**, de Juan José Castelli (Chaco, Argentina). Hoy la venta es informal, presencial y por WhatsApp. El proyecto digitaliza ese canal con un sitio web propio.
+
+La miel es **multifloral de monte nativo** (algarrobo, chañar, garabato, entre otras flores) y se cosecha en el Impenetrable chaqueño.
+
+## Proyecto Integrador EcoStart IA
+
+Es un trabajo práctico individual de 3.er año de la **Tecnicatura Superior en Desarrollo de Software** (IES "René Favaloro", Chaco).
+
+| | |
+|---|---|
+| **Autora** | Juana Molina |
+| **Docente** | Prof. Erick Gastón Ibáñez |
+| **Materias** | Desarrollo de Sitios Web · Dirección y Gestión de Proyectos · El Emprendedor Digital y el Contexto · Legislación Informática |
+| **Repositorio** | [juanimol19/mieles-los-primos-web](https://github.com/juanimol19/mieles-los-primos-web) |
+| **Instagram** | [@losprimos.miel](https://www.instagram.com/losprimos.miel/) |
+
+## Estado
+
+| Sprint | Período | Estado |
+|---|---|---|
+| [Sprint 1](Sprint-1) | — | Entregado: HTML5 semántico |
+| [Sprint 2](Sprint-2) | 14/09 al 02/10/2026 | En curso: CSS, JSON, responsive, JS de detalle y páginas legales |
+| Sprint 3 | — | Planificado: backend (Laravel/PHP), MySQL y Mercado Pago |
+
+## Contenido de la wiki
+
+- **Sprints:** [Sprint 1](Sprint-1) · [Sprint 2](Sprint-2)
+- **Técnico:** [Decisiones técnicas](Decisiones-técnicas) · [Guía de estilos](Guía-de-estilos) · [Catálogo de productos](Catálogo-de-productos) · [Pruebas responsive](Pruebas-responsive)
+- **Legal:** [Licencias y aspectos legales](Licencias-y-aspectos-legales)
+- **Proceso:** [Flujo de trabajo](Flujo-de-trabajo)
+
+## Cómo probarlo
+
+1. Clonar el repositorio: `git clone https://github.com/juanimol19/mieles-los-primos-web.git`
+2. Abrir la carpeta en VS Code y levantar **Live Server** sobre `index.html`.
+3. Para el responsive, usar el modo dispositivo de las DevTools (F12).
+
+> `producto.html` lee `data/productos.json` con `fetch`, así que **necesita un servidor local**. Abierto con doble clic (`file://`) muestra un aviso.
