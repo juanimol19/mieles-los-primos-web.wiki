@@ -13,6 +13,7 @@ Es un trabajo práctico individual de 3.er año de la **Tecnicatura Superior en 
 | **Autora** | Juana Molina |
 | **Docente** | Prof. Erick Gastón Ibáñez |
 | **Materias** | Desarrollo de Sitios Web · Dirección y Gestión de Proyectos · El Emprendedor Digital y el Contexto · Legislación Informática |
+| **Sitio publicado** | [https://juanimol19.github.io/mieles-los-primos-web/](https://juanimol19.github.io/mieles-los-primos-web/) |
 | **Repositorio** | [juanimol19/mieles-los-primos-web](https://github.com/juanimol19/mieles-los-primos-web) |
 | **Tablero Kanban** | [Mieles Los Primos — Kanban](https://github.com/users/juanimol19/projects/7) |
 | **Instagram** | [@losprimos.miel](https://www.instagram.com/losprimos.miel/) |
@@ -33,6 +34,11 @@ Es un trabajo práctico individual de 3.er año de la **Tecnicatura Superior en 
 - **Proceso:** [Flujo de trabajo](Flujo-de-trabajo)
 
 ## Cómo probarlo
+
+**Online:** https://juanimol19.github.io/mieles-los-primos-web/ (GitHub Pages, publicado desde la rama `dev`). Se abre desde cualquier celular o computadora.
+
+**En la compu:**
+
 
 1. Clonar el repositorio: `git clone https://github.com/juanimol19/mieles-los-primos-web.git`
 2. Abrir la carpeta en VS Code y levantar **Live Server** sobre `index.html`.
