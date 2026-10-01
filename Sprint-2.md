@@ -29,7 +29,7 @@ El estado de cada tarea se sigue en el [tablero Kanban](https://github.com/users
 
 | Issue | Tarea | PR | Estado |
 |---|---|---|---|
-| [#1](https://github.com/juanimol19/mieles-los-primos-web/issues/1) | Estructura del proyecto | [#22](https://github.com/juanimol19/mieles-los-primos-web/pull/22) | Abierta: falta el Lienzo de Modelo de Negocios |
+| [#1](https://github.com/juanimol19/mieles-los-primos-web/issues/1) | Estructura del proyecto | [#22](https://github.com/juanimol19/mieles-los-primos-web/pull/22), [#58](https://github.com/juanimol19/mieles-los-primos-web/pull/58) | ✅ (con el [Lienzo de Modelo de Negocios](https://github.com/juanimol19/mieles-los-primos-web/blob/dev/docs/Lienzo_de_Modelo_de_Negocios.png)) |
 | [#2](https://github.com/juanimol19/mieles-los-primos-web/issues/2) | CSS base: variables, tipografías y reset | [#23](https://github.com/juanimol19/mieles-los-primos-web/pull/23) | ✅ |
 | [#3](https://github.com/juanimol19/mieles-los-primos-web/issues/3) | Catálogo de datos en `productos.json` | [#26](https://github.com/juanimol19/mieles-los-primos-web/pull/26) | ✅ |
 | [#4](https://github.com/juanimol19/mieles-los-primos-web/issues/4) | Header y footer | [#25](https://github.com/juanimol19/mieles-los-primos-web/pull/25) | ✅ |
