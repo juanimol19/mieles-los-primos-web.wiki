@@ -23,7 +23,7 @@ Es un trabajo práctico individual de 3.er año de la **Tecnicatura Superior en 
 | Sprint | Período | Estado |
 |---|---|---|
 | [Sprint 1](Sprint-1) | — | Entregado: HTML5 semántico |
-| [Sprint 2](Sprint-2) | 14/09 al 02/10/2026 | En curso: CSS, JSON, responsive, JS de detalle y páginas legales |
+| [Sprint 2](Sprint-2) | 14/09 al 02/10/2026 | Entregado (01/10/2026): CSS, JSON, responsive, JS de detalle y carrito, y páginas legales |
 | Sprint 3 | — | Planificado: backend (Laravel/PHP), MySQL y Mercado Pago |
 
 ## Contenido de la wiki

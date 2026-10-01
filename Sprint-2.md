@@ -56,17 +56,17 @@ El estado de cada tarea se sigue en el [tablero Kanban](https://github.com/users
 
 | Issue | Informe | Materia | Estado |
 |---|---|---|---|
-| [#15](https://github.com/juanimol19/mieles-los-primos-web/issues/15) | Diagrama de Gantt y control de desvíos | Dirección y Gestión de Proyectos | En revisión |
-| [#16](https://github.com/juanimol19/mieles-los-primos-web/issues/16) | Matriz y registro de riesgos | Dirección y Gestión de Proyectos | En revisión |
-| [#17](https://github.com/juanimol19/mieles-los-primos-web/issues/17) | Startup vs. Empresa Tradicional | El Emprendedor Digital y el Contexto | En revisión |
-| [#18](https://github.com/juanimol19/mieles-los-primos-web/issues/18) | Estrategia de canales y embudo de conversión | El Emprendedor Digital y el Contexto | En revisión |
-| [#19](https://github.com/juanimol19/mieles-los-primos-web/issues/19) | Política de Privacidad | Legislación Informática | En revisión |
+| [#15](https://github.com/juanimol19/mieles-los-primos-web/issues/15) | Diagrama de Gantt y control de desvíos | Dirección y Gestión de Proyectos | ✅ |
+| [#16](https://github.com/juanimol19/mieles-los-primos-web/issues/16) | Matriz y registro de riesgos | Dirección y Gestión de Proyectos | ✅ |
+| [#17](https://github.com/juanimol19/mieles-los-primos-web/issues/17) | Startup vs. Empresa Tradicional | El Emprendedor Digital y el Contexto | ✅ |
+| [#18](https://github.com/juanimol19/mieles-los-primos-web/issues/18) | Estrategia de canales y embudo de conversión | El Emprendedor Digital y el Contexto | ✅ |
+| [#19](https://github.com/juanimol19/mieles-los-primos-web/issues/19) | Política de Privacidad | Legislación Informática | ✅ |
 | [#20](https://github.com/juanimol19/mieles-los-primos-web/issues/20) | Justificación del modelo de licenciamiento | Legislación Informática | ✅ (implementada en [#47](https://github.com/juanimol19/mieles-los-primos-web/pull/47)) |
-| [#21](https://github.com/juanimol19/mieles-los-primos-web/issues/21) | Portafolio del Sprint 2 | Todas | En curso: informes y carátula subidos ([#51](https://github.com/juanimol19/mieles-los-primos-web/pull/51), [#52](https://github.com/juanimol19/mieles-los-primos-web/pull/52)) |
+| [#21](https://github.com/juanimol19/mieles-los-primos-web/issues/21) | Portafolio del Sprint 2 | Todas | ✅ Entregado el 01/10/2026 ([#51](https://github.com/juanimol19/mieles-los-primos-web/pull/51), [#52](https://github.com/juanimol19/mieles-los-primos-web/pull/52)) |
 
 Los informes se redactaron en Word y tienen formato **APA 7**: portada, doble espacio, sangría de 1,27 cm, tablas y figuras numeradas, y referencias con sangría francesa.
 
-Los informes y la carátula con el índice del portafolio están en la carpeta [`docs/Sprint 2/`](https://github.com/juanimol19/mieles-los-primos-web/tree/dev/docs/Sprint%202) del repositorio ([#51](https://github.com/juanimol19/mieles-los-primos-web/pull/51)). La carátula incluye los links al sitio publicado, al repositorio y al tablero Kanban ([#52](https://github.com/juanimol19/mieles-los-primos-web/pull/52)).
+Los informes y la carátula con el índice del portafolio están en la carpeta [`docs/Sprint 2/`](https://github.com/juanimol19/mieles-los-primos-web/tree/dev/docs/Sprint%202) del repositorio ([#51](https://github.com/juanimol19/mieles-los-primos-web/pull/51)) y se entregaron en la carpeta de Google Drive de la cátedra. La carátula incluye los links al sitio publicado, al repositorio y al tablero Kanban ([#52](https://github.com/juanimol19/mieles-los-primos-web/pull/52)).
 
 ## Páginas del sitio al cierre del sprint
 
