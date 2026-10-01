@@ -34,11 +34,12 @@ Estas son las decisiones que se tomaron durante el desarrollo y por qué se toma
 
 | Decisión | Motivo |
 |---|---|
-| **JavaScript puro, sin frameworks** (`js/producto.js`) | Vue.js queda fuera del Sprint 2. Una sola página de detalle (`producto.html?id=N`) sirve para todos los productos. |
+| **JavaScript puro, sin frameworks** (`js/producto.js` y `js/carrito.js`) | Vue.js queda fuera del Sprint 2. Una sola página de detalle (`producto.html?id=N`) sirve para todos los productos. |
 | **`fetch` de `data/productos.json`** | El JSON es la única fuente de datos del detalle: no se repiten precios ni descripciones. Como contrapartida, hace falta un servidor local (Live Server). |
 | **`createElement` + `textContent`** en lugar de `innerHTML` | Ningún texto del JSON se interpreta como HTML. |
 | **Mensajes de error** (id inexistente o JSON que no carga) | La página nunca queda en blanco: siempre ofrece volver al catálogo. |
-| **"Agregar al carrito" simulado** | El carrito real (guardar productos y sumar totales) corresponde al Sprint 3. |
+| **Carrito en `localStorage`** ([#56](https://github.com/juanimol19/mieles-los-primos-web/issues/56)) | Sin backend todavía, el navegador guarda el carrito y no se pierde al cambiar de página. Solo se guardan el `id` y la cantidad: nombre, precio e imagen se leen siempre del JSON, así un cambio de precio se ve enseguida. En el Sprint 3 el carrito pasa al backend (Laravel + MySQL). |
+| **`js/carrito.js` en todas las páginas** | El contador del header está en todas las páginas. Las funciones compartidas (`crear`, `formatearPrecio`) están ahí y `producto.js` las reutiliza. |
 
 ## Interacción y animaciones
 

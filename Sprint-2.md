@@ -49,6 +49,8 @@ El estado de cada tarea se sigue en el [tablero Kanban](https://github.com/users
 | [#43](https://github.com/juanimol19/mieles-los-primos-web/issues/43) | Catálogo en el inicio y página de detalle de producto | [#45](https://github.com/juanimol19/mieles-los-primos-web/pull/45) | ✅ |
 | [#44](https://github.com/juanimol19/mieles-los-primos-web/issues/44) | Mejoras visuales del diseño | [#46](https://github.com/juanimol19/mieles-los-primos-web/pull/46) | ✅ |
 | [#49](https://github.com/juanimol19/mieles-los-primos-web/issues/49) | Instagram real en el footer | [#50](https://github.com/juanimol19/mieles-los-primos-web/pull/50) | ✅ |
+| [#54](https://github.com/juanimol19/mieles-los-primos-web/issues/54) | Favicon con el logo de la abeja | [#55](https://github.com/juanimol19/mieles-los-primos-web/pull/55) | ✅ |
+| [#56](https://github.com/juanimol19/mieles-los-primos-web/issues/56) | Carrito funcional con JavaScript (contador y página del carrito) | [#57](https://github.com/juanimol19/mieles-los-primos-web/pull/57) | ✅ |
 
 ### Documentación e informes
 
@@ -74,8 +76,8 @@ Los informes y la carátula con el índice del portafolio están en la carpeta [
 | `catalogo.html` | Barra de categorías y grilla de productos | Grid con `grid-template-areas` |
 | `producto.html` | Detalle de un producto (`?id=`) | JavaScript puro + `fetch` del JSON |
 | `origen.html` | Historia del emprendimiento | Grid de dos columnas y tarjetas |
-| `carrito.html` | Tabla de productos y resumen | Tabla responsive y Grid `2fr 1fr` |
-| `checkout.html` | Formulario de compra | Grid con sub-grillas de campos y `fieldset` |
+| `carrito.html` | Tabla de productos y resumen | Tabla responsive, Grid `2fr 1fr` y JavaScript puro (`localStorage`) |
+| `checkout.html` | Formulario de compra y resumen del carrito | Grid con sub-grillas de campos y `fieldset` |
 | `privacidad.html` | Política de Privacidad (Ley 25.326) | Maquetación de texto legal |
 
 ← [Sprint 1](Sprint-1) · [Inicio](Home) · [Decisiones técnicas](Decisiones-técnicas) →
