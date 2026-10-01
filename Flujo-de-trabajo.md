@@ -39,6 +39,10 @@ Se usa el formato convencional, en español y con la referencia a la issue:
 - **Área:** `html`, `css`, `datos`, `legal`, `documentacion`, `setup`
 - **Prioridad:** `prioridad-alta`, `prioridad-media`
 
+## Pautas para Claude Code
+
+El archivo [`CLAUDE.md`](https://github.com/juanimol19/mieles-los-primos-web/blob/dev/CLAUDE.md) de la raíz del repositorio ([#53](https://github.com/juanimol19/mieles-los-primos-web/pull/53)) reúne las pautas que sigue el asistente Claude Code: alcance del sprint, reglas de la cátedra, criterios de estilo CSS y este mismo flujo de ramas e issues.
+
 ## Probar antes de mergear
 
 - Levantar el sitio con **Live Server** (hace falta por el `fetch` de `producto.html`).
