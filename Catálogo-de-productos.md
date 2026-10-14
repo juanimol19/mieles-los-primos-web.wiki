@@ -1,6 +1,6 @@
 # Catálogo de productos (`data/productos.json`)
 
-El archivo es un array de objetos, uno por producto. `producto.html` lo lee con `fetch` para armar el detalle.
+El archivo es un array de objetos, uno por producto. Lo lee `js/productos.js` con `fetch` + `async/await`, y con esos datos se arman las tarjetas del catálogo y del inicio, el detalle de producto y el carrito.
 
 ## Campos
 
@@ -16,6 +16,7 @@ El archivo es un array de objetos, uno por producto. `producto.html` lo lee con 
 | `precio_mayorista` | número o `null` | extra | Precio por mayor; `null` si no hay |
 | `precio_a_confirmar` | booleano | extra | `true` si todavía no hay precio: el detalle muestra "Precio a confirmar" y solo ofrece consultar por WhatsApp |
 | `presentacion` | texto | extra | Peso o formato (ej.: `800 g`) |
+| `resumen` | texto | extra | Bajada corta de la tarjeta del inicio (ej.: `Miel multifloral`) |
 
 Los campos extra se pueden agregar, pero **nunca se quitan los obligatorios** (regla de la cátedra).
 

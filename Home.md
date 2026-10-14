@@ -24,11 +24,11 @@ Es un trabajo práctico individual de 3.er año de la **Tecnicatura Superior en 
 |---|---|---|
 | [Sprint 1](Sprint-1) | — | Entregado: HTML5 semántico |
 | [Sprint 2](Sprint-2) | 14/09 al 02/10/2026 | Entregado (01/10/2026): CSS, JSON, responsive, JS de detalle y carrito, y páginas legales |
-| Sprint 3 | — | Planificado: backend (Laravel/PHP), MySQL y Mercado Pago |
+| [Sprint 3](Sprint-3) | 05/10 al 23/10/2026 | En curso: catálogo dinámico con `fetch`, carrito en JS, checkout y requisitos legales (Ley 24.240) |
 
 ## Contenido de la wiki
 
-- **Sprints:** [Sprint 1](Sprint-1) · [Sprint 2](Sprint-2)
+- **Sprints:** [Sprint 1](Sprint-1) · [Sprint 2](Sprint-2) · [Sprint 3](Sprint-3)
 - **Técnico:** [Decisiones técnicas](Decisiones-técnicas) · [Guía de estilos](Guía-de-estilos) · [Catálogo de productos](Catálogo-de-productos) · [Pruebas responsive](Pruebas-responsive)
 - **Legal:** [Licencias y aspectos legales](Licencias-y-aspectos-legales)
 - **Proceso:** [Flujo de trabajo](Flujo-de-trabajo)
@@ -44,4 +44,4 @@ Es un trabajo práctico individual de 3.er año de la **Tecnicatura Superior en 
 2. Abrir la carpeta en VS Code y levantar **Live Server** sobre `index.html`.
 3. Para el responsive, usar el modo dispositivo de las DevTools (F12).
 
-> `producto.html` lee `data/productos.json` con `fetch`, así que **necesita un servidor local**. Abierto con doble clic (`file://`) muestra un aviso.
+> El catálogo, el inicio y `producto.html` leen `data/productos.json` con `fetch`, así que **necesita un servidor local**. Abierto con doble clic (`file://`) muestra un aviso.

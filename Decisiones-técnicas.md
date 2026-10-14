@@ -34,12 +34,17 @@ Estas son las decisiones que se tomaron durante el desarrollo y por qué se toma
 
 | Decisión | Motivo |
 |---|---|
-| **JavaScript puro, sin frameworks** (`js/producto.js` y `js/carrito.js`) | Vue.js queda fuera del Sprint 2. Una sola página de detalle (`producto.html?id=N`) sirve para todos los productos. |
+| **JavaScript puro, sin frameworks** | Vue.js queda fuera del proyecto. Una sola página de detalle (`producto.html?id=N`) sirve para todos los productos. |
+| **ES modules** (`<script type="module">`, `import` / `export`) ([#59](https://github.com/juanimol19/mieles-los-primos-web/issues/59)) | Cada archivo declara qué usa de los otros, sin funciones globales. `utilidades.js` (crear elementos, formatear precios), `productos.js` (lectura del JSON), `catalogo.js` (tarjetas y filtro), `carrito.js` y `producto.js`. |
+| **`async/await` con `try/catch`** | `productos.js` es el único que hace `fetch` y revisa `respuesta.ok` (un 404 no hace fallar a `fetch`). Quien lo llama atrapa el error y muestra un mensaje. |
+| **Tarjetas generadas desde el JSON** ([#59](https://github.com/juanimol19/mieles-los-primos-web/issues/59)) | El catálogo y el inicio no tienen productos escritos a mano. Los botones de filtro se crean con las categorías que hay en el JSON. |
+| **Delegación de eventos** en "Agregar al carrito" | El clic se escucha en el documento y se revisa si vino de un botón `data-agregar`: así funcionan los botones de tarjetas creadas después de cargar la página. |
+| **Evento `pageshow`** | Al volver con "Atrás", el navegador puede mostrar la página guardada en memoria (bfcache) sin ejecutar el JS: `pageshow` vuelve a leer el carrito para que el contador no quede viejo. |
 | **`fetch` de `data/productos.json`** | El JSON es la única fuente de datos del detalle: no se repiten precios ni descripciones. Como contrapartida, hace falta un servidor local (Live Server). |
 | **`createElement` + `textContent`** en lugar de `innerHTML` | Ningún texto del JSON se interpreta como HTML. |
 | **Mensajes de error** (id inexistente o JSON que no carga) | La página nunca queda en blanco: siempre ofrece volver al catálogo. |
 | **Carrito en `localStorage`** ([#56](https://github.com/juanimol19/mieles-los-primos-web/issues/56)) | Sin backend todavía, el navegador guarda el carrito y no se pierde al cambiar de página. Solo se guardan el `id` y la cantidad: nombre, precio e imagen se leen siempre del JSON, así un cambio de precio se ve enseguida. En el Sprint 3 el carrito pasa al backend (Laravel + MySQL). |
-| **`js/carrito.js` en todas las páginas** | El contador del header está en todas las páginas. Las funciones compartidas (`crear`, `formatearPrecio`) están ahí y `producto.js` las reutiliza. |
+| **`js/carrito.js` en todas las páginas** | El contador del header está en todas las páginas. |
 
 ## Interacción y animaciones
 
