@@ -45,6 +45,8 @@ Estas son las decisiones que se tomaron durante el desarrollo y por qué se toma
 | **Mensajes de error** (id inexistente o JSON que no carga) | La página nunca queda en blanco: siempre ofrece volver al catálogo. |
 | **Carrito en `localStorage`** ([#56](https://github.com/juanimol19/mieles-los-primos-web/issues/56)) | Sin backend todavía, el navegador guarda el carrito y no se pierde al cambiar de página. Solo se guardan el `id` y la cantidad: nombre, precio e imagen se leen siempre del JSON, así un cambio de precio se ve enseguida. En el Sprint 3 el carrito pasa al backend (Laravel + MySQL). |
 | **`js/carrito.js` en todas las páginas** | El contador del header está en todas las páginas. |
+| **Evento `storage`** ([#60](https://github.com/juanimol19/mieles-los-primos-web/issues/60)) | Si el carrito cambia en otra pestaña, el navegador avisa a las demás y se actualizan el contador, la tabla y el total sin recargar. |
+| **`Intl.NumberFormat` con moneda ARS** | Formato estándar de pesos argentinos (`$ 8.850`), con punto de miles y sin decimales. Un solo lugar (`formatearPrecio`) para todo el sitio. |
 
 ## Interacción y animaciones
 
