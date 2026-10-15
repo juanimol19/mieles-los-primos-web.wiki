@@ -46,7 +46,7 @@ Tiene 13 secciones:
 
 ### Implementación en el sitio
 
-- **Checkout:** la casilla "Leí y acepto la Política de Privacidad" es **obligatoria y no viene marcada**, porque el consentimiento tiene que ser una acción expresa. La casilla de promociones es opcional y tampoco viene marcada.
+- **Checkout:** la casilla "Acepto los Términos y Condiciones y la Política de Privacidad" (Anexo B, ítem 2; issue #62) es **obligatoria y no viene marcada**: `js/checkout.js` no deja confirmar la compra si no está tildada, porque el consentimiento tiene que ser una acción expresa. La casilla de promociones es opcional y tampoco viene marcada.
 - **Footer:** leyenda de protección de datos con el link a la política y el email para ejercer los derechos ARCO.
 - **Datos mínimos:** la provincia y la localidad solo se piden si se elige envío a domicilio.
 
@@ -57,7 +57,7 @@ Implementa los ítems 3, 4 y 5 del Anexo B de los Términos y Condiciones (art. 
 - **Dónde está:** página propia `arrepentimiento.html`, con un aviso destacado arriba del hero del inicio y un link en el footer de todas las páginas.
 - **Sin registro:** el formulario pide solo nombre, correo, N.º de pedido (formato `LP-000123`) y producto ("Todos los productos del pedido" o uno del catálogo, leído de `productos.json`). La validación es la nativa del navegador (`required`, `type="email"`).
 - **Código simulado:** al enviar se muestra un código `ARR-AAAAMMDD-XXXX` (fecha + 4 caracteres al azar, sin 0/O ni 1/I) y el aviso de que se enviará dentro de las 24 horas por el mismo medio (el correo ingresado). Nada se envía ni se guarda: es una simulación académica (`js/arrepentimiento.js`).
-- **Checkout:** el resumen muestra la leyenda de los 10 días corridos para arrepentirse, con el link a la página en una pestaña nueva. La leyenda en la confirmación de compra queda para [#62](https://github.com/juanimol19/mieles-los-primos-web/issues/62).
+- **Checkout:** el resumen muestra la leyenda de los 10 días corridos para arrepentirse, con el link a la página en una pestaña nueva. La leyenda también aparece en la confirmación de compra ([#62](https://github.com/juanimol19/mieles-los-primos-web/issues/62)).
 
 ## Datos de contacto
 
