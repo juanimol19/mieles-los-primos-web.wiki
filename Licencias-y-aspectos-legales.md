@@ -50,6 +50,15 @@ Tiene 13 secciones:
 - **Footer:** leyenda de protección de datos con el link a la política y el email para ejercer los derechos ARCO.
 - **Datos mínimos:** la provincia y la localidad solo se piden si se elige envío a domicilio.
 
+## Botón de Arrepentimiento (Ley 24.240)
+
+Implementa los ítems 3, 4 y 5 del Anexo B de los Términos y Condiciones (art. 34 de la Ley 24.240 y Res. SCI 424/2020). Issue [#61](https://github.com/juanimol19/mieles-los-primos-web/issues/61).
+
+- **Dónde está:** página propia `arrepentimiento.html`, con un aviso destacado arriba del hero del inicio y un link en el footer de todas las páginas.
+- **Sin registro:** el formulario pide solo nombre, correo, N.º de pedido (formato `LP-000123`) y producto ("Todos los productos del pedido" o uno del catálogo, leído de `productos.json`). La validación es la nativa del navegador (`required`, `type="email"`).
+- **Código simulado:** al enviar se muestra un código `ARR-AAAAMMDD-XXXX` (fecha + 4 caracteres al azar, sin 0/O ni 1/I) y el aviso de que se enviará dentro de las 24 horas por el mismo medio (el correo ingresado). Nada se envía ni se guarda: es una simulación académica (`js/arrepentimiento.js`).
+- **Checkout:** el resumen muestra la leyenda de los 10 días corridos para arrepentirse, con el link a la página en una pestaña nueva. La leyenda en la confirmación de compra queda para [#62](https://github.com/juanimol19/mieles-los-primos-web/issues/62).
+
 ## Datos de contacto
 
 - **Instagram:** [@losprimos.miel](https://www.instagram.com/losprimos.miel/) (real).
