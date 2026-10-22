@@ -11,11 +11,15 @@ La paleta está inspirada en la miel y en el monte chaqueño.
 | `--color-amber` | `#E0A023` | Fondo de botones, bordes, subrayados y decoración. **No usar para texto sobre blanco.** |
 | `--color-amber-hover` | `#C4861A` | Botones al pasar el mouse e íconos |
 | `--color-amber-texto` | `#A0680F` | **Texto** en ámbar sobre blanco (contraste 4.7:1): precios, links y link activo |
-| `--color-cream` | `#FBF8F1` | Fondos suaves: beneficios, footer y fondo de las imágenes |
-| `--color-brown` | `#3B2A1A` | Texto principal y texto de los botones ámbar |
-| `--color-text-muted` | `#7A6A57` | Texto secundario (subtítulos y descripciones) |
+| `--color-cream` | `#FBF8F1` | **Fondo general** del sitio (desde el rediseño, #75) |
+| `--color-arena` | `#F3EBDD` | Superficies destacadas sobre el crema: avisos, paneles, beneficios y fondo de las fotos |
+| `--color-brown` | `#3B2A1A` | Texto principal, texto de los botones ámbar y franja del Botón de Arrepentimiento |
+| `--color-brown-oscuro` | `#2E2014` | Fondo de la sección "Del monte a tu mesa" y del footer |
+| `--color-dorado-claro` | `#F6C35A` | Texto dorado y links sobre fondo oscuro (contraste 9.6:1) |
+| `--color-texto-claro` | `#D9CBB4` | Texto secundario sobre fondo oscuro (contraste 9.9:1) |
+| `--color-text-muted` | `#6E5C48` | Texto secundario (contraste 5.2:1 sobre arena y 6:1 sobre blanco) |
 | `--color-border` | `#EDE6DA` | Bordes de tarjetas y separadores |
-| `--color-white` | `#FFFFFF` | Fondo general |
+| `--color-white` | `#FFFFFF` | Fondo de tarjetas, campos y botón del carrito |
 
 El botón flotante de WhatsApp usa `#128C7E`, el verde de la marca WhatsApp.
 
@@ -25,8 +29,8 @@ Las fuentes vienen de Google Fonts.
 
 | Variable | Fuente | Uso |
 |---|---|---|
-| `--font-heading` | **Lora** (500, 600 y 700), con Georgia de respaldo | Títulos, nombre de la marca y precio del detalle |
-| `--font-body` | **Inter** (400, 500 y 600), con la fuente del sistema de respaldo | Texto, menú, botones y formularios |
+| `--font-heading` | **Lora** (500, 600 y 700, más itálica 500 y 600), con Georgia de respaldo | Títulos, nombre de la marca y precio del detalle |
+| `--font-body` | **Inter** (400, 500, 600 y 700), con la fuente del sistema de respaldo | Texto, menú, botones y formularios |
 
 ## Espaciados
 
@@ -43,11 +47,14 @@ Las fuentes vienen de Google Fonts.
 
 | Variable | Valor | Uso |
 |---|---|---|
-| `--radius` | 0.5rem | Tarjetas, imágenes y campos |
+| `--radius` | 0.75rem | Imágenes chicas, campos y avisos |
+| `--radius-grande` | 1.75rem | Tarjetas y bloques grandes |
 | `--radius-full` | 999px | Botones, etiquetas y contador (forma de "píldora") |
-| `--shadow-suave` | `0 2px 8px` marrón al 8 % | Tarjetas y header en reposo |
-| `--shadow-elevada` | `0 10px 24px` marrón al 16 % | Botones al pasar el mouse |
-| `--transicion` | `0.25s ease` | Todas las transiciones del sitio |
+| `--shadow-suave` | `0 1px 3px` marrón al 10 % | Tarjetas y botón del carrito en reposo |
+| `--shadow-elevada` | `0 1.75rem 3.5rem` marrón al 16 % | Tarjetas al pasar el mouse |
+| `--shadow-miel` | `0 0.5rem 1.5rem` ámbar al 35 % | Resplandor de los botones ámbar |
+| `--transicion` | `0.25s ease` | Transiciones cortas (botones, links) |
+| `--curva` | `cubic-bezier(0.2, 0.7, 0.2, 1)` | Animaciones de entrada y de las tarjetas: arranca rápido y frena suave |
 
 ## Breakpoints
 
@@ -55,7 +62,7 @@ Las fuentes vienen de Google Fonts.
 |---|---|---|
 | Celular (base) | — | Todo en una columna, y el menú en su propia fila |
 | Tablet | `@media (min-width: 768px)` | Header en una fila, footer en columnas, detalle de producto en 2 columnas y catálogo con barra lateral |
-| Escritorio | `@media (min-width: 1024px)` | Hero más alto, beneficios en 4 columnas, y carrito y checkout con resumen lateral (`2fr 1fr`) |
+| Escritorio | `@media (min-width: 1024px)` | Beneficios en 4 columnas, y carrito y checkout con resumen lateral (`2fr 1fr`) |
 
 ## Componentes reutilizables
 
@@ -63,7 +70,11 @@ Las fuentes vienen de Google Fonts.
 |---|---|
 | `.boton` | Botón principal: ámbar con texto marrón. Se eleva al pasar el mouse. |
 | `.boton-secundario` | Botón blanco con borde ámbar (ej.: "Ver catálogo completo" y "Consultar por WhatsApp"). |
-| `.boton-claro` | Botón con borde blanco y fondo transparente, para usar sobre fotos oscuras (hero). |
+| `.boton-linea` | Botón transparente con borde marrón fino (hero). |
+| `.boton-crema` | Botón crema sobre la caja ámbar de contacto. |
+| `.boton-agregar` | Botón redondo "+" de las tarjetas del inicio: gira y se vuelve ámbar al pasar el mouse. |
+| `.seccion-encabezado` | Antetítulo chico en mayúsculas + título grande (inicio). |
+| `.aviso-flotante` | Aviso abajo al centro al agregar un producto (lo crea `js/carrito.js`). |
 | `.tarjeta` | Contenedor con borde, esquinas redondeadas y sombra suave. |
 | `.tarjeta-link` | Tarjeta clickeable: link estirado, elevación y zoom de la foto al pasar el mouse. |
 | `.titulo-decorado` | Título centrado con líneas ámbar a los costados (pseudo-elementos). |

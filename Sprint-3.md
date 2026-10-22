@@ -18,7 +18,10 @@ Reglas: JavaScript puro con **ES modules**, sin frameworks ni librerías de terc
 | [#60](https://github.com/juanimol19/mieles-los-primos-web/issues/60) | Carrito con ES modules: agregar, eliminar, cantidades, contador y total | [#64](https://github.com/juanimol19/mieles-los-primos-web/pull/64) | ✅ |
 | [#61](https://github.com/juanimol19/mieles-los-primos-web/issues/61) | Botón de Arrepentimiento (Ley 24.240) y leyenda en el checkout | [#65](https://github.com/juanimol19/mieles-los-primos-web/pull/65) | ✅ |
 | [#62](https://github.com/juanimol19/mieles-los-primos-web/issues/62) | Validación del checkout y confirmación simulada de la orden | [#67](https://github.com/juanimol19/mieles-los-primos-web/pull/67) | ✅ |
-| [#66](https://github.com/juanimol19/mieles-los-primos-web/issues/66) | Página de Términos y Condiciones (`terminos.html`) | — | En curso |
+| [#66](https://github.com/juanimol19/mieles-los-primos-web/issues/66) | Página de Términos y Condiciones (`terminos.html`) | [#68](https://github.com/juanimol19/mieles-los-primos-web/pull/68) | ✅ |
+| [#69](https://github.com/juanimol19/mieles-los-primos-web/issues/69) | Plan de Casos de Prueba (63 casos ejecutados) | [#76](https://github.com/juanimol19/mieles-los-primos-web/pull/76) | ✅ |
+| [#77](https://github.com/juanimol19/mieles-los-primos-web/issues/77) | Corrección de los 3 defectos del plan de pruebas y re-ejecución | [#78](https://github.com/juanimol19/mieles-los-primos-web/pull/78), [#79](https://github.com/juanimol19/mieles-los-primos-web/pull/79) | ✅ |
+| [#75](https://github.com/juanimol19/mieles-los-primos-web/issues/75) | Change Request: rediseño visual moderno con animaciones | [#80](https://github.com/juanimol19/mieles-los-primos-web/pull/80) | ✅ |
 
 ## Validación del checkout y confirmación simulada (#62)
 
@@ -26,5 +29,15 @@ Reglas: JavaScript puro con **ES modules**, sin frameworks ni librerías de terc
 - La dirección solo es obligatoria con "Envío a domicilio".
 - La confirmación muestra el N.º de pedido `LP-000000` (el mismo formato que pide el Botón de Arrepentimiento), el detalle, los totales, la fecha, los datos de entrega y de pago y la leyenda de los 10 días. Después vacía el carrito.
 - `js/carrito.js` exporta `cargarItems`, `calcularTotal`, `crearFilaResumen` y `vaciarCarrito` para no repetir código.
+
+## Rediseño visual (#75, Change Request)
+
+Pedida el 20/10 y aprobada para el Sprint 4. Se adelantó al Sprint 3 (22/10) por decisión de la Project Manager, porque el Sprint 4 queda solo para la presentación.
+
+- **Todas las páginas:** fondo crema, botones de 44 px, tarjetas con esquinas de 1.75rem, header translúcido (`backdrop-filter`) con ícono SVG del carrito y footer marrón oscuro.
+- **Inicio:** hero en dos columnas (foto en arco, hexágono que gira, etiquetas flotantes), cinta animada con las flores del monte (marquesina con la lista repetida dos veces), tarjetas con botón "+", sección "Del monte a tu mesa" en 3 pasos (numerados con contadores CSS) y bloque de contacto.
+- **JS:** `mostrarAviso()` en `js/carrito.js` (aviso flotante con `role="status"`) y rebote del contador al sumar productos.
+- **Accesibilidad:** `prefers-reduced-motion` frena todas las animaciones y el foco visible pasó a ámbar oscuro (contraste mayor a 3:1).
+- **Pruebas:** el plan se re-ejecutó completo y dio 62 aprobados y 1 pendiente, sin regresiones.
 
 ← [Sprint 2](Sprint-2) · [Inicio](Home) · [Decisiones técnicas](Decisiones-técnicas) →
