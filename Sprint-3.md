@@ -22,6 +22,8 @@ Reglas: JavaScript puro con **ES modules**, sin frameworks ni librerías de terc
 | [#69](https://github.com/juanimol19/mieles-los-primos-web/issues/69) | Plan de Casos de Prueba (63 casos ejecutados) | [#76](https://github.com/juanimol19/mieles-los-primos-web/pull/76) | ✅ |
 | [#77](https://github.com/juanimol19/mieles-los-primos-web/issues/77) | Corrección de los 3 defectos del plan de pruebas y re-ejecución | [#78](https://github.com/juanimol19/mieles-los-primos-web/pull/78), [#79](https://github.com/juanimol19/mieles-los-primos-web/pull/79) | ✅ |
 | [#75](https://github.com/juanimol19/mieles-los-primos-web/issues/75) | Change Request: rediseño visual moderno con animaciones | [#80](https://github.com/juanimol19/mieles-los-primos-web/pull/80) | ✅ |
+| [#73](https://github.com/juanimol19/mieles-los-primos-web/issues/73) | Panel de métricas de conversión (KPIs) | [#81](https://github.com/juanimol19/mieles-los-primos-web/pull/81) | ✅ |
+| [#71](https://github.com/juanimol19/mieles-los-primos-web/issues/71) | Kanban y registro de Change Requests (registro subido en #81; faltan las capturas del tablero) | [#81](https://github.com/juanimol19/mieles-los-primos-web/pull/81) | En curso |
 
 ## Validación del checkout y confirmación simulada (#62)
 
@@ -39,5 +41,14 @@ Pedida el 20/10 y aprobada para el Sprint 4. Se adelantó al Sprint 3 (22/10) po
 - **JS:** `mostrarAviso()` en `js/carrito.js` (aviso flotante con `role="status"`) y rebote del contador al sumar productos.
 - **Accesibilidad:** `prefers-reduced-motion` frena todas las animaciones y el foco visible pasó a ámbar oscuro (contraste mayor a 3:1).
 - **Pruebas:** el plan se re-ejecutó completo y dio 62 aprobados y 1 pendiente, sin regresiones.
+
+## Documentos del Sprint 3 (`docs/Sprint 3/`)
+
+| Documento | Tarea |
+|---|---|
+| `Plan_de_Casos_de_Prueba_Sprint3_Los_Primos.docx` | 3.4: 63 casos ejecutados, con re-ejecuciones del 20/10 y del 22/10 |
+| `Control_de_Cambios_Sprint3_Los_Primos.docx` | 3.3: registro de Change Requests CR-01 a CR-05 |
+| `Panel_de_KPIs_Sprint3_Los_Primos.docx` | 3.6: CTR, conversión simulada, CAC teórico y 4 indicadores más |
+| `Terminos_y_Condiciones_Los_Primos.docx` | 3.7 y 3.8: contrato de adhesión, vigente desde el 20/10 (igual que `terminos.html`) |
 
 ← [Sprint 2](Sprint-2) · [Inicio](Home) · [Decisiones técnicas](Decisiones-técnicas) →
