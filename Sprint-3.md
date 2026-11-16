@@ -27,6 +27,7 @@ Reglas: JavaScript puro con **ES modules**, sin frameworks ni librerías de terc
 | [#71](https://github.com/juanimol19/mieles-los-primos-web/issues/71) | Kanban y registro de Change Requests, con captura del tablero de Trello | [#81](https://github.com/juanimol19/mieles-los-primos-web/pull/81), [#83](https://github.com/juanimol19/mieles-los-primos-web/pull/83) | ✅ |
 | [#72](https://github.com/juanimol19/mieles-los-primos-web/issues/72) | Campaña de Instagram: informe con las 22 piezas (falta publicarlas y completar el registro) | [#82](https://github.com/juanimol19/mieles-los-primos-web/pull/82) | En curso |
 | [#74](https://github.com/juanimol19/mieles-los-primos-web/issues/74) | Carpeta del Sprint 3 en PDF (falta subirla al Drive de la cátedra) | [#83](https://github.com/juanimol19/mieles-los-primos-web/pull/83) | En revisión |
+| [#86](https://github.com/juanimol19/mieles-los-primos-web/issues/86) | CR-07: identidad nueva, frasco 3D, seguimiento y Mis pedidos | [#87](https://github.com/juanimol19/mieles-los-primos-web/pull/87) | 🔄 En curso |
 
 ## Validación del checkout y confirmación simulada (#62)
 
@@ -44,6 +45,18 @@ Pedida el 20/10 y aprobada para el Sprint 4. Se adelantó al Sprint 3 (22/10) po
 - **JS:** `mostrarAviso()` en `js/carrito.js` (aviso flotante con `role="status"`) y rebote del contador al sumar productos.
 - **Accesibilidad:** `prefers-reduced-motion` frena todas las animaciones y el foco visible pasó a ámbar oscuro (contraste mayor a 3:1).
 - **Pruebas:** el plan se re-ejecutó completo y dio 62 aprobados y 1 pendiente, sin regresiones.
+
+## CR-07: identidad visual nueva (16/11/2026, en curso)
+
+La marca cambió de identidad: logo con sello circular (verde oscuro, beige y marrón) y etiquetas hexagonales. El diseño parte del prototipo que armó Claude chat.
+
+- **Paleta y tipografías:** verde oscuro, beige, marrón y dorado miel; títulos en Barlow Condensed y texto en Barlow. Se cambiaron los valores de las variables de `:root` (los nombres siguen iguales). Ver [Guía de estilos](Guía-de-estilos).
+- **Inicio:** escena 3D con Three.js (`js/frasco3d.js`): dos frascos de vidrio con las etiquetas reales que giran con el scroll a lo largo de 4 pantallas, fondo que cambia de color y tarjetas glass. Reemplaza al hero con el panal 3D de la CR-06.
+- **Catálogo:** nuevo producto "Frasco de almendras en miel 200 g" ($7.500, simulado).
+- **Checkout:** localidades sugeridas según la provincia (`data/localidades.json` con un `<datalist>`) y seguimiento simulado del pedido con una abeja que avanza por 4 etapas.
+- **Mis pedidos** (`pedidos.html`, `js/pedidos.js`): historial en localStorage sin datos personales, con estado, Botón de Arrepentimiento y opción de borrar el historial (Ley 25.326).
+- **Botón de Arrepentimiento:** ahora también en la confirmación de compra, con el N.º de pedido cargado (`arrepentimiento.html?pedido=LP-000000`). Se quitó la franja del inicio: sigue en el footer.
+- **Pendiente:** fotos reales de los frascos, pesos y precios reales, prueba en celular y registro de la CR-07 en el Control de Cambios.
 
 ## Documentos del Sprint 3 (`docs/Sprint 3/`)
 

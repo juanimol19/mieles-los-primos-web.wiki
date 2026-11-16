@@ -4,22 +4,26 @@ Todos los valores salen de las variables de `:root` en `css/styles.css`. Para ca
 
 ## Paleta de colores
 
-La paleta está inspirada en la miel y en el monte chaqueño.
+La paleta sale del logo nuevo (CR-07, noviembre 2026). Las variables conservan sus nombres anteriores para no tener que tocar el resto del CSS.
 
 | Variable | Color | Uso |
 |---|---|---|
-| `--color-amber` | `#E0A023` | Fondo de botones, bordes, subrayados y decoración. **No usar para texto sobre blanco.** |
-| `--color-amber-hover` | `#C4861A` | Botones al pasar el mouse e íconos |
-| `--color-amber-texto` | `#A0680F` | **Texto** en ámbar sobre blanco (contraste 4.7:1): precios, links y link activo |
-| `--color-cream` | `#FBF8F1` | **Fondo general** del sitio (desde el rediseño, #75) |
-| `--color-arena` | `#F3EBDD` | Superficies destacadas sobre el crema: avisos, paneles, beneficios y fondo de las fotos |
-| `--color-brown` | `#3B2A1A` | Texto principal, texto de los botones ámbar y franja del Botón de Arrepentimiento |
-| `--color-brown-oscuro` | `#2E2014` | Fondo de la sección "Del monte a tu mesa" y del footer |
-| `--color-dorado-claro` | `#F6C35A` | Texto dorado y links sobre fondo oscuro (contraste 9.6:1) |
-| `--color-texto-claro` | `#D9CBB4` | Texto secundario sobre fondo oscuro (contraste 9.9:1) |
-| `--color-text-muted` | `#6E5C48` | Texto secundario (contraste 5.2:1 sobre arena y 6:1 sobre blanco) |
-| `--color-border` | `#EDE6DA` | Bordes de tarjetas y separadores |
+| `--color-amber` | `#C9973A` | Dorado miel: fondo de botones, bordes y decoración. **No usar para texto sobre blanco.** |
+| `--color-amber-hover` | `#A97A26` | Botones al pasar el mouse |
+| `--color-amber-texto` | `#85601C` | **Texto** dorado sobre claro (contraste 5.7:1 sobre blanco) |
+| `--color-cream` | `#F4EEE0` | Beige del logo: **fondo general** del sitio |
+| `--color-arena` | `#EAE2CF` | Superficies destacadas: avisos, paneles y seguimiento del pedido |
+| `--color-brown` | `#2B1F1A` | Marrón de "LOS PRIMOS": texto principal |
+| `--color-brown-oscuro` | `#1F3A2B` | Verde oscuro del logo: sección "Del monte a tu mesa" y footer |
+| `--color-verde` | `#24402F` | Verde del arco del logo |
+| `--color-ladrillo` | `#B5442B` | Rojo ladrillo de las etiquetas (solo acentos) |
+| `--color-dorado-claro` | `#E2B85C` | Texto dorado sobre el verde oscuro (contraste 6.6:1) |
+| `--color-texto-claro` | `#D8D2BF` | Texto secundario sobre el verde oscuro |
+| `--color-text-muted` | `#6E5C48` | Texto secundario sobre claro |
+| `--color-border` | `#E3DAC6` | Bordes de tarjetas y separadores |
 | `--color-white` | `#FFFFFF` | Fondo de tarjetas, campos y botón del carrito |
+
+Efecto vidrio (glassmorphism) en la escena del inicio: clases `.vidrio` (sobre fondo oscuro) y `.vidrio-claro` (sobre fondo beige), en `css/efectos.css`.
 
 El botón flotante de WhatsApp usa `#128C7E`, el verde de la marca WhatsApp.
 
@@ -29,8 +33,8 @@ Las fuentes vienen de Google Fonts.
 
 | Variable | Fuente | Uso |
 |---|---|---|
-| `--font-heading` | **Lora** (500, 600 y 700, más itálica 500 y 600), con Georgia de respaldo | Títulos, nombre de la marca y precio del detalle |
-| `--font-body` | **Inter** (400, 500, 600 y 700), con la fuente del sistema de respaldo | Texto, menú, botones y formularios |
+| `--font-heading` | **Barlow Condensed** (500, 600 y 700), con Arial Narrow de respaldo | Títulos (h1 y h2 en mayúsculas, como el logo) y nombre de la marca |
+| `--font-body` | **Barlow** (400, 500, 600 y 700), con la fuente del sistema de respaldo | Texto, menú, botones y formularios |
 
 ## Espaciados
 
